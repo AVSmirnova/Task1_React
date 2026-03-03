@@ -1,5 +1,5 @@
 import './Layout.css';
-import efremovaxeniya from '../../assets/efremovaxeniya.png'
+import smirnovana from '../../assets/SmirnovaAV.jpg'
 export function Layout({ children }) {
 
     return (
@@ -8,15 +8,16 @@ export function Layout({ children }) {
 
             <div className="info"> 
                     <div className="info__text">
-                        <h1 >Меня зовут Ефремова Ксения,</h1>
-                        <h1>изучаю веб-разработку</h1>
+                        <h1 >Меня зовут Смирнова Анастасия,</h1>
+                        <h1>  я преподаю в колледже и  </h1>
+                        <h1> сейчас изучаю веб-разработку</h1>
                     </div>
-                        <p className='info-p'>Цель - научиться создават красивые веб-сайты, которые удобны для людей.</p>
+                        <p className='info-p'>Моя цель - научиться разрабатывать веб-сайты с помощью библиотеки React.</p>
 
             </div>
                         
 
-            <img src={efremovaxeniya} alt="Efremova Xeniya" className='myfoto'/>        
+            <img src={smirnovana} alt="Smirvova Anastasia" className='myfoto'/>        
         
         </main>
     )
